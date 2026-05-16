@@ -1,0 +1,147 @@
+*{
+    padding: 0;
+    margin: 0;
+    body {
+  font-family: "Poppins", sans-serif;
+  font-weight: 100;
+  font-style: normal;
+      background-color:pink;
+}
+
+.poppins-extralight {
+  font-family: "Poppins", sans-serif;
+  font-weight: 200;
+  font-style: normal;
+      background-color: pink;
+}
+
+.poppins-light {
+  font-family: "Poppins", sans-serif;
+  font-weight: 300;
+  font-style: normal;
+      background-color: pink;
+}
+
+.poppins-regular {
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+      background-color: pink;
+}
+
+.poppins-medium {
+  font-family: "Poppins", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+      background-color: pink;
+}
+
+.poppins-semibold {
+  font-family: "Poppins",sans-serif;
+  font-weight: 600;
+  font-style: normal;
+      background-color:pink;
+}
+
+.poppins-bold {
+  font-family: "Poppins", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+      background-color:pink;
+}
+
+.poppins-extrabold {
+  font-family: "Poppins", sans-serif;
+  font-weight: 800;
+  font-style: normal;
+      background-color: pink;
+}
+
+.poppins-black {
+  font-family: "Poppins", sans-serif;
+  font-weight: 900;
+  font-style: normal;
+      background-color:pink;
+
+}
+
+.poppins-thin-italic {
+  font-family: "Poppins", sans-serif;
+  font-weight: 100;
+  font-style: italic;
+      background-color: pink;
+}
+
+.poppins-extralight-italic {
+  font-family: "Poppins", sans-serif;
+  font-weight: 200;
+  font-style: italic;
+      background-color:pink;
+}
+
+.poppins-light-italic {
+  font-family: "Poppins", sans-serif;
+  font-weight: 300;
+  font-style: italic;
+      background-color:pink;
+}
+
+.poppins-regular-italic {
+  font-family: "Poppins",sans-serif;
+  font-weight: 400;
+  font-style: italic;
+      background-color:pink;
+}
+
+.poppins-medium-italic {
+  font-family: "Poppins", sans-serif;
+  font-weight: 500;
+  font-style: italic;
+      background-color:pink;
+}
+
+.poppins-semibold-italic {
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  font-style: italic;
+    background-color:pink;
+}
+
+.poppins-bold-italic {
+  font-family: "Poppins", sans-serif;
+  font-weight: 700;
+  font-style: italic;
+    background-color:pink;
+}
+
+.poppins-extrabold-italic {
+  font-family: "Poppins", sans-serif;
+  font-weight: 800;
+  font-style: italic;
+    background-color:pink;
+
+}
+
+.poppins-black-italic {
+  font-family: "Poppins", sans-serif;
+  font-weight: 900;
+  font-style: italic;
+  background-color:pink;
+}
+
+.titlebar{
+    color:red;
+    text-align: center;
+}
+.container{
+  display: flex;
+  flex-wrap:wrap;
+    justify-content: space-around;
+
+    
+}
+
+.container div{
+    width: 200px;
+}
+}'

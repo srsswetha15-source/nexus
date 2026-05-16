@@ -1,0 +1,15 @@
+<h1>meesho</h1>
+<p>paragram</p>
+<a>https://www.cauverycollege.ac.in/M1.aspx</a>
+<img src https://wadhwanifoundation.org/partner/cauvery-college-for-women.jpg alt="description">
+<h2>ordered list with number</h2>
+<ol type=1>
+<li>anu</li>
+<li>nani</li>
+<ol type=A>
+<li>anu</li>
+<li>nani</li>
+<ol type=a>
+<li>anu</li>
+<li>nani</li>
+
